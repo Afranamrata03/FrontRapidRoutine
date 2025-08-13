@@ -1,4 +1,169 @@
-html {
-  height: 100%;
-  width: 100%;
+/* Body background */
+body {
+  background-color: #a4d787;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0 1rem;
+  transition: background-color 0.5s ease;
+}
+
+h1, h2 {
+  color: #2e3b2e;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+}
+
+/* Navbar */
+.navbar-nav {
+  gap: 2rem;
+  white-space: nowrap;
+}
+
+.nav-link {
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #a4d787;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+/* Button styling */
+button {
+  background-color: darkgreen;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #7a9a2e;
+}
+
+/* Service boxes */
+.service-box {
+  color: #2e3b2e;
+  border-left: 6px solid;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.purple-box {
+  background-color: #b271cf;
+  border-color: #654579;
+  color: white;
+}
+
+.pink-box {
+  background-color: #ffc2d1;
+  border-color: #b271cf;
+}
+
+.yellow-box {
+  background-color: #ffdc5e;
+  border-color: #654579;
+}
+
+.green-box {
+  background-color: #654579;
+  border-color: #b271cf;
+  color: white;
+}
+
+/* Alerts */
+.alert-warning {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+/* Sections */
+section {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* About & Skills Section */
+#about, #skills {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  color: #2e3b2e;
+  line-height: 1.5;
+}
+
+/* Skills images */
+.skill-img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.skill-img:hover {
+  transform: scale(1.05);
+}
+
+/* Design Assets Section */
+#design-assets {
+  background-color: white;
+  padding: 2rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.wireframe-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.wireframe-gallery img {
+  width: 360px; 
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.wireframe-gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Color Palette Container*/
+.color-palette {
+  display: flex;
+  flex-direction: row;
+  justify-content: center; 
+  gap: 10px; 
+  margin-top: 1rem;
+}
+
+/* Color Palette boxes */
+.color-box {
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
 }
